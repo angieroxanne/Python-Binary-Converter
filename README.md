@@ -4,6 +4,10 @@
 
 A Python GUI application built with Tkinter that allows users to build binary numbers and convert them to decimal and hexadecimal values.
 
+## Application Preview
+
+![Binary Converter Application](binary_converter_demo.png)
+
 ## Features
 
 - Interactive binary input using 0 and 1 buttons
